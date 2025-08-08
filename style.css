@@ -1,0 +1,13 @@
+/* Custom styles to enhance the visual design */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f3f4f6;
+    /* Light gray background */
+}
+
+.container {
+    width: 90%;
+    max-width: 400px;
+}
